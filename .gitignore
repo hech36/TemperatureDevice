@@ -1,0 +1,22 @@
+# Keil 构建产物（本地生成，不入库）
+firmware/Objects/
+firmware/Listings/
+firmware/*.uvguix.*
+firmware/*.log
+firmware/*.bak
+*.o
+*.d
+*.crf
+*.axf
+*.lnp
+*.map
+*.lst
+*.dep
+*.htm
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
